@@ -1,0 +1,2 @@
+MBSE stands for _Model Base systems Enginieering_, it constitutes more than a tool, a filosofy that combines methodology, language an tools. 
+In the folowing pages we will discuss subjects related with this form of modeling across diferent aplications. 
